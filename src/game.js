@@ -1,0 +1,1 @@
+function winner(b){const l=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];for(const [a,b1,c] of l){if(b[a]&&b[a]===b[b1]&&b[a]===b[c])return b[a];}return null;}function draw(b){return b.every(Boolean)&&!winner(b);}function bestMove(board){if(board[4]==='') return 4;for(let i=0;i<9;i++) if(board[i]==='') return i;return -1;}module.exports={winner,draw,bestMove};

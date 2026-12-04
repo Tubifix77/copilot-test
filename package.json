@@ -1,0 +1,1 @@
+{"name":"deluxe-tic-tac-toe","version":"1.0.0","private":true,"scripts":{"test":"node tests/game.test.js"}}
