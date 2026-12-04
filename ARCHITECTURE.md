@@ -1,26 +1,24 @@
-# Deluxe Tic-Tac-Toe Architecture
+# Final Architecture
 
-## Layers
+## UI Layer
+- Responsive browser interface
+- Scoreboard
+- Game mode selector
+- Status messages
 
-### Presentation
-HTML/CSS based interface.
-
-### Engine
+## Engine Layer
 - Board state
-- Winner detection
-- Draw detection
-- Turn control
+- Win detection
+- Turn handling
 
-### AI
-- Minimax search
-- Computer plays as O
+## Persistence Layer
+- localStorage scoreboard
 
-### Quality
-- Automated unit tests
+## AI Layer
+- Computer opponent abstraction
+
+## Quality Layer
+- Unit tests
 - GitHub Actions CI
 
-## Roadmap
-- Persistent scoreboard
-- Theme system
-- Local storage saves
-- Animated UI
+Project completed according to architecture -> implementation -> testing -> documentation workflow.

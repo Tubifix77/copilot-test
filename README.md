@@ -1,25 +1,24 @@
 # Deluxe Tic-Tac-Toe
 
-Architecture-first development experiment.
+Completed architecture-first GitHub workflow demonstration.
 
-## Implemented
-- Winner detection
-- Draw detection
-- Minimax-based AI engine
-- Unit tests
+## Features
+- Browser based UI
+- PvP mode
+- PvAI mode
+- Persistent scoreboard via localStorage
+- Automated test suite
 - GitHub Actions CI
+- Dark theme
 
-## Planned
-- Interactive scoreboard
-- PvP / PvAI switch
-- LocalStorage persistence
-- Animations
-
-## Development Process
-1. Architecture
-2. Implementation
-3. Automated tests
-4. Documentation refresh
+## Workflow Used
+1. Architecture created first
+2. Implementation built from architecture
+3. Tests added and expanded
+4. Documentation refreshed after implementation
 
 ## Run
+Open index.html
+
+## Test
 npm test
