@@ -1,24 +1,35 @@
 # Deluxe Tic-Tac-Toe
 
-Completed architecture-first GitHub workflow demonstration.
+## Project Status
+Complete (v1.0.0)
 
 ## Features
-- Browser based UI
-- PvP mode
-- PvAI mode
-- Persistent scoreboard via localStorage
-- Automated test suite
+- Player vs Player
+- Player vs AI
+- Score persistence using localStorage
+- Automated tests
 - GitHub Actions CI
 - Dark theme
 
-## Workflow Used
-1. Architecture created first
-2. Implementation built from architecture
-3. Tests added and expanded
-4. Documentation refreshed after implementation
+## Repository Documents
+- ARCHITECTURE.md
+- QA_REVIEW.md
+- RELEASE_NOTES.md
+- CONTRIBUTING.md
 
-## Run
-Open index.html
+## Workflow Demonstrated
+1. Architecture
+2. Implementation
+3. Testing
+4. Documentation refresh
+5. QA review
+6. Release preparation
 
-## Test
+## Running
+Open index.html in a browser.
+
+## Testing
 npm test
+
+## Version
+v1.0.0
