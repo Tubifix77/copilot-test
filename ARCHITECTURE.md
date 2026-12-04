@@ -1,28 +1,26 @@
-# Deluxe Tic-Tac-Toe
+# Deluxe Tic-Tac-Toe Architecture
 
-## Architecture
+## Layers
 
-### UI Layer
-- Responsive HTML interface
-- Scoreboard
-- Mode selector
-- Status display
+### Presentation
+HTML/CSS based interface.
 
-### Game Engine
-- Board state management
-- Win detection
-- Draw detection
-- Turn management
-
-### AI Layer
-- Minimax-based move selection
-- Unbeatable AI mode
-
-### Testing Strategy
+### Engine
+- Board state
 - Winner detection
 - Draw detection
-- AI move selection
-- Regression tests
+- Turn control
 
-### CI
-GitHub Actions executes tests for every push and pull request.
+### AI
+- Minimax search
+- Computer plays as O
+
+### Quality
+- Automated unit tests
+- GitHub Actions CI
+
+## Roadmap
+- Persistent scoreboard
+- Theme system
+- Local storage saves
+- Animated UI

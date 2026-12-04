@@ -1,27 +1,25 @@
 # Deluxe Tic-Tac-Toe
 
-Deluxe Tic-Tac-Toe is a browser game project used to test an architecture-first workflow.
+Architecture-first development experiment.
 
-## Current Features
+## Implemented
 - Winner detection
 - Draw detection
-- Basic AI move selection
-- Automated tests
+- Minimax-based AI engine
+- Unit tests
 - GitHub Actions CI
 
-## Project Structure
-- ARCHITECTURE.md
-- src/game.js
-- tests/game.test.js
-- index.html
-- style.css
-- script.js
+## Planned
+- Interactive scoreboard
+- PvP / PvAI switch
+- LocalStorage persistence
+- Animations
 
-## Run Tests
+## Development Process
+1. Architecture
+2. Implementation
+3. Automated tests
+4. Documentation refresh
+
+## Run
 npm test
-
-## Roadmap
-- Minimax AI
-- Improved UI
-- Persistent score tracking
-- Themes and animations
