@@ -1,18 +1,22 @@
 # Deluxe Tic-Tac-Toe
 
-A browser-based Tic-Tac-Toe game with score tracking and AI mode.
+A more advanced browser-based Tic-Tac-Toe implementation.
 
 ## Features
-- Player vs Player
-- Player vs AI
-- Scoreboard
-- Reset game
+- PvP mode
+- PvAI mode
+- Score tracking
+- Reset board
+- Unbeatable AI (planned architecture)
+- GitHub Actions CI
 
-## Files
-- index.html
-- style.css
-- script.js
-- tests/game.test.js
+## Development Flow
+1. Architecture
+2. Implementation
+3. Testing
+4. Documentation refresh
 
-## CI
-GitHub Actions runs the test suite on every push.
+## Test
+Run:
+
+node tests/game.test.js

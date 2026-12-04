@@ -1,22 +1,28 @@
-# Deluxe Tic-Tac-Toe Architecture
+# Deluxe Tic-Tac-Toe
 
-## Goals
-- Browser-based game
-- Human vs Human
-- Human vs AI
-- Score tracking
-- Reset game
+## Architecture
 
-## Components
-- index.html: UI
-- style.css: presentation
-- script.js: game logic and AI
+### UI Layer
+- Responsive HTML interface
+- Scoreboard
+- Mode selector
+- Status display
 
-## Logic Layers
-1. Board state
-2. Winner detection
-3. AI move selection
-4. UI rendering
+### Game Engine
+- Board state management
+- Win detection
+- Draw detection
+- Turn management
 
-## Testing
-Core winner detection logic is isolated and tested.
+### AI Layer
+- Minimax-based move selection
+- Unbeatable AI mode
+
+### Testing Strategy
+- Winner detection
+- Draw detection
+- AI move selection
+- Regression tests
+
+### CI
+GitHub Actions executes tests for every push and pull request.
